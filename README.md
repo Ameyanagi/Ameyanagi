@@ -1,26 +1,39 @@
 # Hi, I'm Ameyanagi
 
-I build scientific software, developer tools, and AI-assisted products in Rust, Python, TypeScript, WebAssembly, and Mojo.
+I build tools for drawing molecules, analyzing spectra, and plotting scientific data. I also work on developer tools and AI applications.
+
+[![Sponsor this work](assets/sponsor.svg)](https://github.com/sponsors/Ameyanagi)
 
 [Projects](#projects) · [npm](#npm) · [PyPI](#pypi) · [Rust crates](#rust-crates) · [Demos](#project-demos) · [All repositories](https://github.com/Ameyanagi?tab=repositories)
 
 ## Projects
 
+### Chemical drawing and NMR
+
+| Project | What you can do | Links |
+| --- | --- | --- |
+| <img src="https://raw.githubusercontent.com/Ameyanagi/ReShiki/main/assets/branding/exports/light/icon-32.png" alt="" width="20" /> [ReShiki](https://github.com/Ameyanagi/ReShiki) | Draw molecules and reaction schemes, compare molecular orbitals, and export publication figures | [Website](https://reshiki.com/) · [Try it](https://reshiki.com/demo/) · [Guide](https://reshiki.com/guide/first-molecule/) · [Download](https://github.com/Ameyanagi/ReShiki/releases/latest) · [Homebrew](https://github.com/Ameyanagi/homebrew-tap) |
+| [ReNMR](https://github.com/Ameyanagi/renmr) | Process small-molecule NMR spectra, simulate spin systems, and test assignments against a structure | [Docs](https://ameyanagi.github.io/renmr/) · [Fitting tutorial](https://ameyanagi.github.io/renmr/ReNMR-DE.html) · [Dev builds](https://github.com/Ameyanagi/renmr/releases) |
+| [nazuchem](https://github.com/Ameyanagi/nazuchem) | Convert between IUPAC-style chemical names and SMILES in Rust, Python, or JavaScript | [Rust](https://crates.io/crates/nazuchem) · [Python](https://pypi.org/project/nazuchem/) · [npm](https://www.npmjs.com/package/nazuchem) |
+| [Reaction Orbitals](https://github.com/Ameyanagi/reshiki4education) | Follow textbook reactions through their transition states with energy profiles and interactive 3D orbitals | [Explore reactions](https://education.reshiki.com/) |
+| [Chemical Drawing Atlas](https://github.com/Ameyanagi/chemical-drawing-atlas) | Compare how different editors draw the same three molecules, then check features and licenses | [Compare tools](https://atlas.reshiki.com/) · [How we test](https://atlas.reshiki.com/how-we-test/) |
+| [RSpin](https://github.com/Ameyanagi/RSpin) | Read, process, and simulate NMR spectra in Rust and WebAssembly | [Source](https://github.com/Ameyanagi/RSpin) |
+
+I keep screenshots and test results for ReShiki issues and pull requests in [ReShiki-evidence](https://github.com/Ameyanagi/ReShiki-evidence).
+
 ### Scientific software
 
 | Project | Stack | What it is | Links |
 | --- | --- | --- | --- |
-| <img src="https://raw.githubusercontent.com/Ameyanagi/rexafs/main/assets/brand/rexafs-icon.png" alt="" width="20" /> [rexafs](https://github.com/Ameyanagi/rexafs) | Rust, Python, TypeScript | XAS/EXAFS analysis with normalization, background removal, Fourier transforms, path fitting, and a desktop application | [Website](https://rexafs.com/) · [Docs](https://rexafs.com/docs/getting-started/) · [Desktop releases](https://github.com/Ameyanagi/rexafs/releases/latest) |
-| <img src="https://raw.githubusercontent.com/Ameyanagi/ReShiki/main/assets/branding/exports/light/icon-32.png" alt="" width="20" /> [ReShiki](https://github.com/Ameyanagi/ReShiki) | Rust, Iced | Chemical structure drawing, reaction schemes, and SVG/PDF/PNG figure exports, with offline chemistry tools and an optional AI assistant | [Website](https://reshiki.com/) · [Visual manual](https://reshiki.com/guide/first-molecule/) · [Desktop releases](https://github.com/Ameyanagi/ReShiki/releases/latest) · [Promo](https://reshiki.com/#promo-video) |
-| <img src="https://raw.githubusercontent.com/Ameyanagi/refeff/main/assets/refeff-icon.png" alt="" width="20" /> [refeff](https://github.com/Ameyanagi/refeff) | Rust, WebAssembly | Safe-Rust port of FEFF10 for EXAFS, XANES, and related X-ray spectra, with a CLI and embeddable computation engine | [v0.3.0](https://github.com/Ameyanagi/refeff/releases/tag/v0.3.0) · [crates.io](https://crates.io/crates/refeff) · [Docs](https://docs.rs/refeff) |
+| <img src="https://raw.githubusercontent.com/Ameyanagi/rexafs/main/assets/brand/rexafs-icon.png" alt="" width="20" /> [rexafs](https://github.com/Ameyanagi/rexafs) | Rust, Python, TypeScript | XAS/EXAFS processing, joint fitting, and atomic structure refinement on the desktop and in Rust | [Website](https://rexafs.com/) · [Docs](https://rexafs.com/docs/getting-started/) · [Desktop releases](https://github.com/Ameyanagi/rexafs/releases/latest) · [Browser preview](https://rexafs.com/app/) |
+| <img src="https://raw.githubusercontent.com/Ameyanagi/refeff/main/assets/refeff-icon.png" alt="" width="20" /> [refeff](https://github.com/Ameyanagi/refeff) | Rust, WebAssembly | Safe-Rust port of FEFF10 for EXAFS, XANES, and related X-ray spectra, with a CLI and embeddable computation engine | [Releases](https://github.com/Ameyanagi/refeff/releases/latest) · [crates.io](https://crates.io/crates/refeff) · [Docs](https://docs.rs/refeff) |
 | [feff10-rs](https://github.com/Ameyanagi/feff10-rs) | Rust, Python, Fortran | FEFF10 integration with Rust and Python APIs, a CLI, and a C interface | [crates.io](https://crates.io/crates/feff10) · [PyPI](https://pypi.org/project/feff10-rs/) · [Releases](https://github.com/Ameyanagi/feff10-rs/releases/latest) |
-| <img src="https://raw.githubusercontent.com/Ameyanagi/ruviz/main/docs/assets/logo/ruviz-logo-32.png" alt="" width="20" /> [ruviz](https://github.com/Ameyanagi/ruviz) | Rust, Python, TypeScript | 2D and 3D plotting with 29 core plot types, publication figures, notebook widgets, and interactive browser controls | [Demo](https://youtu.be/6MT_hu8xpjo) · [v0.14.1](https://github.com/Ameyanagi/ruviz/releases/tag/v0.14.1) · [Rust](https://crates.io/crates/ruviz) · [Python](https://pypi.org/project/ruviz/) · [npm](https://www.npmjs.com/package/ruviz) |
+| <img src="https://raw.githubusercontent.com/Ameyanagi/ruviz/main/docs/assets/logo/ruviz-logo-32.png" alt="" width="20" /> [ruviz](https://github.com/Ameyanagi/ruviz) | Rust, Python, TypeScript | 2D and 3D plots, animations, and publication figures with Python and WebAssembly bindings | [Demo](https://youtu.be/6MT_hu8xpjo) · [Releases](https://github.com/Ameyanagi/ruviz/releases/latest) · [Rust](https://crates.io/crates/ruviz) · [Python](https://pypi.org/project/ruviz/) · [npm](https://www.npmjs.com/package/ruviz) |
 | <img src="https://raw.githubusercontent.com/Ameyanagi/baselines/main/docs/assets/branding/baselines-icon-midnight-hex-v2.png" alt="" width="20" /> [baselines](https://github.com/Ameyanagi/baselines) | Rust, Python, WebAssembly | Baseline correction for signals, spectra, and 2D surfaces, with optional GPU kernels | [crates.io](https://crates.io/crates/baselines) · [PyPI](https://pypi.org/project/baselines-rs/) · [npm](https://www.npmjs.com/package/baselines-rs) · [Demo](https://youtu.be/nAsXHbcthLA) |
 | <img src="https://raw.githubusercontent.com/Ameyanagi/webxraydb-rs/main/assets/icon-512.png" alt="" width="20" /> [WebXrayDB](https://github.com/Ameyanagi/webxraydb-rs) | Rust, TypeScript | Browser and desktop X-ray reference tools for attenuation, scattering, optics, and XAS sample preparation | [Web app](https://webxraydb-rs.ameyanagi.com/) · [Demo](https://youtu.be/tt1Y-5KL51Q) · [Desktop releases](https://github.com/Ameyanagi/webxraydb-rs/releases/latest) |
 | <img src="https://raw.githubusercontent.com/Ameyanagi/xraydb-rs/main/assets/icon-512.png" alt="" width="20" /> [xraydb-rs](https://github.com/Ameyanagi/xraydb-rs) | Rust, WebAssembly | Elemental X-ray reference data: absorption edges, emission lines, and cross-sections | [crates.io](https://crates.io/crates/xraydb) · [npm](https://www.npmjs.com/package/xraydb-wasm) |
 | [chemical-formula-rs](https://github.com/Ameyanagi/chemical-formula-rs) | Rust, Python, WebAssembly | Chemical formula and composition parsing, including nested formulas and weight percentages | [crates.io](https://crates.io/crates/chemical-formula) · [PyPI](https://pypi.org/project/chemical-formula-rs/) · [npm](https://www.npmjs.com/package/@ameyanagi/chemical-formula) |
 | [DiCE](https://github.com/Ameyanagi/DiCE) | Rust, Python | Differentiable reaction kinetics, reactor simulation, global fitting, and uncertainty analysis; in development | [Source](https://github.com/Ameyanagi/DiCE) |
-| [RSpin](https://github.com/Ameyanagi/RSpin) | Rust, WebAssembly | NMR library workspace for spectrum IO, processing, analysis, simulation, and prediction | [Source](https://github.com/Ameyanagi/RSpin) |
 | [lmopt](https://github.com/Ameyanagi/lmopt) | Rust | Levenberg-Marquardt nonlinear least-squares optimization using faer | [Source](https://github.com/Ameyanagi/lmopt) |
 | [ondotori-ble](https://github.com/Ameyanagi/ondotori-ble) | Python | Typed BLE advertisement APIs for selected T&amp;D Ondotori sensors | [PyPI](https://pypi.org/project/ondotori-ble/) · [Docs](https://ameyanagi.github.io/ondotori-ble/) |
 | [spdist](https://github.com/Ameyanagi/spdist) | Rust, Python | Distance metrics for comparing curves and measured spectra | [PyPI](https://pypi.org/project/spdist/) |
@@ -96,17 +109,20 @@ Libraries for CJK search, text, graphics, and scientific computing, distributed 
 
 ## Published packages
 
-Published versions checked on **2026-09-13**. npm and PyPI entries link to the published package and its source repository.
+Stable versions checked on **2026-12-29**.
 
 ### npm
 
 | Package | Version | Purpose | Repository |
 | --- | --- | --- | --- |
 | [@ameyanagi/chemical-formula](https://www.npmjs.com/package/@ameyanagi/chemical-formula) | 0.1.3 | Chemical formula and composition parsing | [Source](https://github.com/Ameyanagi/chemical-formula-rs) |
+| [@ameyanagi/reshiki](https://www.npmjs.com/package/@ameyanagi/reshiki) | 0.18.0 | Embeddable chemical drawing editor | [Source](https://github.com/Ameyanagi/ReShiki) |
+| [@ameyanagi/reshiki-headless](https://www.npmjs.com/package/@ameyanagi/reshiki-headless) | 0.18.0 | Structure conversion and drawing without the editor | [Source](https://github.com/Ameyanagi/ReShiki) |
 | [baselines-rs](https://www.npmjs.com/package/baselines-rs) | 0.1.2 | Baseline correction for signals and surfaces | [Source](https://github.com/Ameyanagi/baselines) |
 | [claudeslide](https://www.npmjs.com/package/claudeslide) | 1.4.1 | PowerPoint editing CLI | [Source](https://github.com/Ameyanagi/ClaudeSlide) |
-| [rexafs](https://www.npmjs.com/package/rexafs) | 0.2.4 | XAS spectrum processing | [Source](https://github.com/Ameyanagi/rexafs) |
-| [ruviz](https://www.npmjs.com/package/ruviz) | 0.14.1 | Plotting and interactive visualization | [Source](https://github.com/Ameyanagi/ruviz) |
+| [nazuchem](https://www.npmjs.com/package/nazuchem) | 0.3.0 | Chemical names and SMILES | [Source](https://github.com/Ameyanagi/nazuchem) |
+| [rexafs](https://www.npmjs.com/package/rexafs) | 0.3.0 | XAS spectrum processing | [Source](https://github.com/Ameyanagi/rexafs) |
+| [ruviz](https://www.npmjs.com/package/ruviz) | 0.17.0 | Plotting and interactive visualization | [Source](https://github.com/Ameyanagi/ruviz) |
 | [xraydb-wasm](https://www.npmjs.com/package/xraydb-wasm) | 0.4.1 | X-ray reference database | [Source](https://github.com/Ameyanagi/xraydb-rs) |
 
 ### PyPI
@@ -116,26 +132,29 @@ Published versions checked on **2026-09-13**. npm and PyPI entries link to the p
 | [baselines-rs](https://pypi.org/project/baselines-rs/) | 0.1.1 | Baseline correction for signals and surfaces | [Source](https://github.com/Ameyanagi/baselines) |
 | [chemical-formula-rs](https://pypi.org/project/chemical-formula-rs/) | 0.1.3 | Chemical formula and composition parsing | [Source](https://github.com/Ameyanagi/chemical-formula-rs) |
 | [EasyPPTX](https://pypi.org/project/EasyPPTX/) | 0.11.0 | PowerPoint generation | [Source](https://github.com/Ameyanagi/easypptx) |
-| [feff10-rs](https://pypi.org/project/feff10-rs/) | 0.2.3 | FEFF10 calculation bindings | [Source](https://github.com/Ameyanagi/feff10-rs) |
+| [feff10-rs](https://pypi.org/project/feff10-rs/) | 0.2.4 | FEFF10 calculation bindings | [Source](https://github.com/Ameyanagi/feff10-rs) |
 | [LLMRateLimiter](https://pypi.org/project/LLMRateLimiter/) | 0.3.2 | Distributed LLM API rate limiting | [Source](https://github.com/Ameyanagi/LLMRateLimiter) |
+| [nazuchem](https://pypi.org/project/nazuchem/) | 0.3.0 | Chemical names and SMILES | [Source](https://github.com/Ameyanagi/nazuchem) |
 | [ondotori-ble](https://pypi.org/project/ondotori-ble/) | 0.1.0 | Ondotori BLE readings | [Source](https://github.com/Ameyanagi/ondotori-ble) |
 | [phoenix-chem](https://pypi.org/project/phoenix-chem/) | 0.2.0 | Reactive chemical hazard screening | [Source](https://github.com/Ameyanagi/phoenix-chem) |
 | [pptemp](https://pypi.org/project/pptemp/) | 0.1.0 | Simple PowerPoint helpers | [Source](https://github.com/Ameyanagi/pptemp) |
 | [ra-bio](https://pypi.org/project/ra-bio/) | 0.2.1 | Microorganism risk-reference data | [Source](https://github.com/Ameyanagi/ra-bio) |
 | [ra-law-db](https://pypi.org/project/ra-law-db/) | 0.5.2 | Japanese chemical-law screening data | [Source](https://github.com/Ameyanagi/ra-law-db) |
 | [ra-library](https://pypi.org/project/ra-library/) | 0.4.1 | Chemical risk calculations | [Source](https://github.com/Ameyanagi/ra-library) |
-| [rexafs](https://pypi.org/project/rexafs/) | 0.2.4 | XAS spectrum processing | [Source](https://github.com/Ameyanagi/rexafs) |
-| [ruviz](https://pypi.org/project/ruviz/) | 0.14.1 | Plotting and interactive visualization | [Source](https://github.com/Ameyanagi/ruviz) |
+| [reshiki](https://pypi.org/project/reshiki/) | 0.18.0 | Chemical drawing, conversion, and analysis | [Source](https://github.com/Ameyanagi/ReShiki) |
+| [rexafs](https://pypi.org/project/rexafs/) | 0.3.0 | XAS spectrum processing | [Source](https://github.com/Ameyanagi/rexafs) |
+| [ruviz](https://pypi.org/project/ruviz/) | 0.17.0 | Plotting and interactive visualization | [Source](https://github.com/Ameyanagi/ruviz) |
 | [spdist](https://pypi.org/project/spdist/) | 0.1.3 | Distance metrics for curves | [Source](https://github.com/Ameyanagi/spdist) |
 
 ### Rust crates
 
 | Primary crate | Version | Companion crates |
 | --- | --- | --- |
-| [rexafs](https://crates.io/crates/rexafs) | 0.2.4 | — |
-| [refeff](https://crates.io/crates/refeff) | 0.3.0 | [refeff-cli](https://crates.io/crates/refeff-cli) · [refeff-engine](https://crates.io/crates/refeff-engine) · [refeff-core](https://crates.io/crates/refeff-core) · [refeff-io](https://crates.io/crates/refeff-io) · [refeff-linalg](https://crates.io/crates/refeff-linalg) |
-| [feff10](https://crates.io/crates/feff10) | 0.2.3 | [feff10-cli](https://crates.io/crates/feff10-cli) · [feff10-sys](https://crates.io/crates/feff10-sys) |
-| [ruviz](https://crates.io/crates/ruviz) | 0.14.1 | [ruviz-web](https://crates.io/crates/ruviz-web) · [ruviz-gpui](https://crates.io/crates/ruviz-gpui) · [ruviz-egui](https://crates.io/crates/ruviz-egui) · [ruviz-iced](https://crates.io/crates/ruviz-iced) · [ruviz-slint](https://crates.io/crates/ruviz-slint) |
+| [nazuchem](https://crates.io/crates/nazuchem) | 0.3.0 | [nazuchem-ir](https://crates.io/crates/nazuchem-ir) · [nazuchem-kernel](https://crates.io/crates/nazuchem-kernel) · [nazuchem-n2s](https://crates.io/crates/nazuchem-n2s) · [nazuchem-s2n](https://crates.io/crates/nazuchem-s2n) |
+| [rexafs](https://crates.io/crates/rexafs) | 0.3.0 | — |
+| [refeff](https://crates.io/crates/refeff) | 0.6.0 | [refeff-cli](https://crates.io/crates/refeff-cli) · [refeff-engine](https://crates.io/crates/refeff-engine) · [refeff-core](https://crates.io/crates/refeff-core) · [refeff-io](https://crates.io/crates/refeff-io) · [refeff-linalg](https://crates.io/crates/refeff-linalg) |
+| [feff10](https://crates.io/crates/feff10) | 0.2.4 | [feff10-cli](https://crates.io/crates/feff10-cli) · [feff10-sys](https://crates.io/crates/feff10-sys) |
+| [ruviz](https://crates.io/crates/ruviz) | 0.17.0 | [ruviz-web](https://crates.io/crates/ruviz-web) · [ruviz-gpui](https://crates.io/crates/ruviz-gpui) · [ruviz-egui](https://crates.io/crates/ruviz-egui) · [ruviz-iced](https://crates.io/crates/ruviz-iced) · [ruviz-slint](https://crates.io/crates/ruviz-slint) |
 | [baselines](https://crates.io/crates/baselines) | 0.1.1 | — |
 | [xraydb](https://crates.io/crates/xraydb) | 0.4.1 | [xraydb-data](https://crates.io/crates/xraydb-data) |
 | [chemical-formula](https://crates.io/crates/chemical-formula) | 0.1.3 | — |
@@ -175,8 +194,8 @@ Versions in this table apply to the primary crate. Companion crates have their o
     </td>
     <td width="50%" align="center">
       <strong><a href="https://github.com/Ameyanagi/ReShiki">ReShiki</a></strong><br>
-      <a href="https://reshiki.com/#promo-video"><img src="https://raw.githubusercontent.com/Ameyanagi/ReShiki/main/website/public/media/reshiki-promo-poster.png" alt="Watch the ReShiki promo: chemical drawing and reaction schemes" width="100%" /></a><br>
-      <a href="https://reshiki.com/#promo-video">Watch the 83-second promo</a> · <a href="https://raw.githubusercontent.com/Ameyanagi/ReShiki/main/website/public/media/reshiki-promo.mp4">Download MP4</a>
+      <a href="https://reshiki.com/media/reshiki-promo.mp4"><img src="https://raw.githubusercontent.com/Ameyanagi/ReShiki/main/website/public/media/reshiki-promo-poster.png" alt="Watch the ReShiki promo: chemical drawing and reaction schemes" width="100%" /></a><br>
+      <a href="https://reshiki.com/media/reshiki-promo.mp4">Watch the tour (MP4)</a> · <a href="https://reshiki.com/demo/">Try the editor</a>
     </td>
   </tr>
 </table>
