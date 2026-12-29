@@ -17,7 +17,6 @@ I build tools for drawing molecules, analyzing spectra, and plotting scientific 
 | [nazuchem](https://github.com/Ameyanagi/nazuchem) | Rust, Python, JavaScript | Two-way conversion between IUPAC-style chemical names and SMILES | [Rust](https://crates.io/crates/nazuchem) · [Python](https://pypi.org/project/nazuchem/) · [npm](https://www.npmjs.com/package/nazuchem) |
 | [Reaction Orbitals](https://github.com/Ameyanagi/reshiki4education) | Astro, Python, JavaScript | Textbook reactions illustrated with transition states, energy profiles, and interactive 3D orbitals | [Explore reactions](https://education.reshiki.com/) |
 | [Chemical Drawing Atlas](https://github.com/Ameyanagi/chemical-drawing-atlas) | Astro, TypeScript | Side-by-side comparison of chemical drawing tools using the same three molecules, with features and licenses | [Compare tools](https://atlas.reshiki.com/) · [How we test](https://atlas.reshiki.com/how-we-test/) |
-| [RSpin](https://github.com/Ameyanagi/RSpin) | Rust, WebAssembly | Library for reading, processing, and simulating NMR spectra | [Source](https://github.com/Ameyanagi/RSpin) |
 
 I keep screenshots and test results for ReShiki issues and pull requests in [ReShiki-evidence](https://github.com/Ameyanagi/ReShiki-evidence).
 
