@@ -10,14 +10,14 @@ I build tools for drawing molecules, analyzing spectra, and plotting scientific 
 
 ### Chemical drawing and NMR
 
-| Project | What you can do | Links |
-| --- | --- | --- |
-| <img src="https://raw.githubusercontent.com/Ameyanagi/ReShiki/main/assets/branding/exports/light/icon-32.png" alt="" width="20" /> [ReShiki](https://github.com/Ameyanagi/ReShiki) | Draw molecules and reaction schemes, compare molecular orbitals, and export publication figures | [Website](https://reshiki.com/) · [Try it](https://reshiki.com/demo/) · [Guide](https://reshiki.com/guide/first-molecule/) · [Download](https://github.com/Ameyanagi/ReShiki/releases/latest) · [Homebrew](https://github.com/Ameyanagi/homebrew-tap) |
-| [ReNMR](https://github.com/Ameyanagi/renmr) | Process small-molecule NMR spectra, simulate spin systems, and test assignments against a structure | [Docs](https://ameyanagi.github.io/renmr/) · [Fitting tutorial](https://ameyanagi.github.io/renmr/ReNMR-DE.html) · [Dev builds](https://github.com/Ameyanagi/renmr/releases) |
-| [nazuchem](https://github.com/Ameyanagi/nazuchem) | Convert between IUPAC-style chemical names and SMILES in Rust, Python, or JavaScript | [Rust](https://crates.io/crates/nazuchem) · [Python](https://pypi.org/project/nazuchem/) · [npm](https://www.npmjs.com/package/nazuchem) |
-| [Reaction Orbitals](https://github.com/Ameyanagi/reshiki4education) | Follow textbook reactions through their transition states with energy profiles and interactive 3D orbitals | [Explore reactions](https://education.reshiki.com/) |
-| [Chemical Drawing Atlas](https://github.com/Ameyanagi/chemical-drawing-atlas) | Compare how different editors draw the same three molecules, then check features and licenses | [Compare tools](https://atlas.reshiki.com/) · [How we test](https://atlas.reshiki.com/how-we-test/) |
-| [RSpin](https://github.com/Ameyanagi/RSpin) | Read, process, and simulate NMR spectra in Rust and WebAssembly | [Source](https://github.com/Ameyanagi/RSpin) |
+| Project | Stack | What it is | Links |
+| --- | --- | --- | --- |
+| <img src="https://raw.githubusercontent.com/Ameyanagi/ReShiki/main/assets/branding/exports/light/icon-32.png" alt="" width="20" /> [ReShiki](https://github.com/Ameyanagi/ReShiki) | Rust, Iced | Chemical drawing editor for reaction schemes, molecular orbitals, and publication figures | [Website](https://reshiki.com/) · [Try it](https://reshiki.com/demo/) · [Guide](https://reshiki.com/guide/first-molecule/) · [Download](https://github.com/Ameyanagi/ReShiki/releases/latest) · [Homebrew](https://github.com/Ameyanagi/homebrew-tap) |
+| [ReNMR](https://github.com/Ameyanagi/renmr) | Rust, Iced | Small-molecule NMR analysis with spin simulation and structure-based assignment checks | [Docs](https://ameyanagi.github.io/renmr/) · [Fitting tutorial](https://ameyanagi.github.io/renmr/ReNMR-DE.html) · [Dev builds](https://github.com/Ameyanagi/renmr/releases) |
+| [nazuchem](https://github.com/Ameyanagi/nazuchem) | Rust, Python, JavaScript | Two-way conversion between IUPAC-style chemical names and SMILES | [Rust](https://crates.io/crates/nazuchem) · [Python](https://pypi.org/project/nazuchem/) · [npm](https://www.npmjs.com/package/nazuchem) |
+| [Reaction Orbitals](https://github.com/Ameyanagi/reshiki4education) | Astro, Python, JavaScript | Textbook reactions illustrated with transition states, energy profiles, and interactive 3D orbitals | [Explore reactions](https://education.reshiki.com/) |
+| [Chemical Drawing Atlas](https://github.com/Ameyanagi/chemical-drawing-atlas) | Astro, TypeScript | Side-by-side comparison of chemical drawing tools using the same three molecules, with features and licenses | [Compare tools](https://atlas.reshiki.com/) · [How we test](https://atlas.reshiki.com/how-we-test/) |
+| [RSpin](https://github.com/Ameyanagi/RSpin) | Rust, WebAssembly | Library for reading, processing, and simulating NMR spectra | [Source](https://github.com/Ameyanagi/RSpin) |
 
 I keep screenshots and test results for ReShiki issues and pull requests in [ReShiki-evidence](https://github.com/Ameyanagi/ReShiki-evidence).
 
@@ -194,8 +194,8 @@ Versions in this table apply to the primary crate. Companion crates have their o
     </td>
     <td width="50%" align="center">
       <strong><a href="https://github.com/Ameyanagi/ReShiki">ReShiki</a></strong><br>
-      <a href="https://reshiki.com/media/reshiki-promo.mp4"><img src="https://raw.githubusercontent.com/Ameyanagi/ReShiki/main/website/public/media/reshiki-promo-poster.png" alt="Watch the ReShiki promo: chemical drawing and reaction schemes" width="100%" /></a><br>
-      <a href="https://reshiki.com/media/reshiki-promo.mp4">Watch the tour (MP4)</a> · <a href="https://reshiki.com/demo/">Try the editor</a>
+      <a href="https://reshiki.com/guide/ibuprofen/"><img src="https://reshiki.com/media/ibuprofen/poster.jpg" alt="Watch how to draw (S)-ibuprofen in ReShiki" width="100%" /></a><br>
+      <a href="https://reshiki.com/guide/ibuprofen/">Draw (S)-ibuprofen</a> · <a href="https://reshiki.com/demo/">Try the editor</a> · <a href="https://reshiki.com/media/reshiki-promo.mp4">Full tour (MP4, 24 MB)</a>
     </td>
   </tr>
 </table>
